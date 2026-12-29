@@ -1,0 +1,6 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+html,body,#root{height:100%;margin:0;overflow:hidden;background:#061F19;color:#F2E8D5}
+canvas{display:block;touch-action:none}
+.veil{text-shadow:0 2px 24px #061F19,0 0 8px #061F19}
+.fade{animation:f 2.4s ease both}@keyframes f{from{opacity:0;filter:blur(6px)}}
+@media(prefers-reduced-motion:reduce){.fade{animation:none}}
